@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+## My name is Jacob Dengate. I hope to excell in my C++ class.
 <!--
 **jdengate6-prog/jdengate6-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
